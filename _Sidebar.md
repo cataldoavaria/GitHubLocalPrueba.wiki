@@ -1,4 +1,4 @@
-[Lista Comandos Terminal](https://github.com/susannalles/MinimalEditions/wiki/Lista-Comandos-Terminal) <br/>
+[[Vamos a la Página 2°|Pagina-2]]
 [Lista Comandos Git] (https://github.com/susannalles/MinimalEditions/wiki/Lista-Comandos-Git)<br/>
 [Notas XML-TEI](http://susannalles.github.io/Web-TEI/1.1.html) <br/>
 [Básicos HTML](https://github.com/susannalles/DHSeminar/wiki/Básicos-HTML)<br/>
